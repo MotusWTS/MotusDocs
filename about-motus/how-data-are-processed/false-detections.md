@@ -104,10 +104,11 @@ Where obviously false detections do make it through the automated filters — su
 
 ### Motus R Package
 
-The proper way to fully deal with false positives — and an essential step for most researchers using Motus data for publishable work — is with the Motus R Package. Data downloaded with the R Package includes all data filtered out of view on the website, as well as important extended properties, such as run length, signal strength, and frequency offset, which are key to fully inspecting and filtering your data. Detailed guidelines are provided in the Motus R Package documentation, primarily in the three sections below.
+The proper way to fully deal with false positives — and an essential step for most researchers using Motus data for publishable work — is with the Motus R Package. Data downloaded with the R Package includes all data filtered out of view on the website, as well as important extended properties, such as run length, signal strength, and frequency offset, which are key to fully inspecting and filtering your data. Detailed guidelines are provided in the Motus R Package documentation, primarily in the sections below.
 
 * [Data Cleaning](https://motuswts.github.io/motus/articles/05-data-cleaning.html)
 * [In-depth detection filtering](https://motuswts.github.io/motus/articles/filtering.html)&#x20;
+* [Noisy environments](https://motuswts.github.io/motus/articles/motus-data.html#noisy-environments)
 * [A tool to remove probable false positives ](https://motuswts.github.io/motus/articles/identifying-false-positives.html)
 
 ## Reporting
