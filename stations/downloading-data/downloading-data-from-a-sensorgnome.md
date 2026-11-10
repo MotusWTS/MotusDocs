@@ -114,7 +114,7 @@ Laptop (with FileZilla)
 
 <figure><img src="../../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
 
-5. In the right panel named “Remote site:”, you will see the file directory for the SensorGnome. Click the “/” at the top. Expand the file directory and click on following folders: “dev”, then “sdcard”, then “SGdata”. A list of files with folders for each date will appear in the bottom right pane. Select all the folders for the dates you want to download. (Click the earliest date, then scroll down to the current date, hold Shift and click the current date to select all folders from first to last date.)
+5. In the right panel named “Remote site:”, you will see the file directory for the SensorGnome. Click the “/” at the top. Expand the file directory and click on following folders: “media”, then “sdcard”, then “SGdata”. A list of files with folders for each date will appear in the bottom right pane. Select all the folders for the dates you want to download. (Click the earliest date, then scroll down to the current date, hold Shift and click the current date to select all folders from first to last date.)
 6. Right click on the selected folders and click “Add to queue”. At the bottom left of the page, you will see a tab named “Queued files” with the number of files.
 
 <figure><img src="../../.gitbook/assets/Filezilla screenshot (1).png" alt=""><figcaption></figcaption></figure>
